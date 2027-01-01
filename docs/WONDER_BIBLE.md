@@ -49,12 +49,12 @@ candidate titles are normalized to `Earth` in this Bible.
 | Status | Count |
 |---|---:|
 | Published | 13 |
-| Scheduled | 205 |
+| Scheduled | 215 |
 | Approved | 0 |
-| **Total** | **218** |
+| **Total** | **228** |
 
 As of the editorial date **June 10, 2026**, 13 Wonders are classified
-`Published`. All remaining 205 controlled Wonders now have publication dates
+`Published`. All remaining 215 controlled Wonders now have publication dates
 and are classified `Scheduled`. Validated repository content exists for every
 controlled Wonder.
 
@@ -285,10 +285,20 @@ controlled Wonder.
 | 2026-12-29 | Why do oranges float before they are peeled? | Food | ⭐⭐ Curious Wonder | Scheduled |
 | 2026-12-30 | Why do stars have different colors? | Space | ⭐⭐ Curious Wonder | Scheduled |
 | 2026-12-31 | Why does the new year begin on January 1? | History | ⭐⭐⭐ Mind-Blowing Wonder | Scheduled |
+| 2027-01-01 | Why do cats' eyes shine in the dark? | Animals | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-02 | Why do sundogs appear beside the Sun? | Earth | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-03 | How does a zipper lock its teeth together? | Technology | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-04 | How can six dots make an alphabet? | History | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-05 | Why does Saturn have a six-sided cloud pattern? | Space | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-06 | Why does chocolate sometimes get a white coating? | Food | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-07 | Why do we have fingernails? | Human Body | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-08 | How can snow keep the ground warmer? | Earth | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-09 | Why do some fridge magnets feel bumpy when they slide? | Technology | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-10 | Why do wombats poop cubes? | Weird & Wonderful | ⭐⭐ Curious Wonder | Scheduled |
 
 ## Schedule Gaps
 
-The controlled schedule spans **May 28, 2026 through December 31, 2026** with no
+The controlled schedule spans **May 28, 2026 through January 10, 2027** with no
 missing calendar dates.
 
 ## Approved Wonder Candidate Pool
@@ -300,34 +310,32 @@ rating and assigned publication date in the Scheduled Wonders table.
 
 | Category | Published | Scheduled | Approved | Total |
 |---|---:|---:|---:|---:|
-| Animals | 2 | 25 | 0 | 27 |
-| Earth | 2 | 25 | 0 | 27 |
-| Food | 0 | 28 | 0 | 28 |
-| History | 1 | 27 | 0 | 28 |
-| Human Body | 2 | 25 | 0 | 27 |
-| Space | 3 | 24 | 0 | 27 |
-| Technology | 2 | 25 | 0 | 27 |
-| Weird & Wonderful | 1 | 26 | 0 | 27 |
-| **Total** | **13** | **205** | **0** | **218** |
+| Animals | 2 | 26 | 0 | 28 |
+| Earth | 2 | 27 | 0 | 29 |
+| Food | 0 | 29 | 0 | 29 |
+| History | 1 | 28 | 0 | 29 |
+| Human Body | 2 | 26 | 0 | 28 |
+| Space | 3 | 25 | 0 | 28 |
+| Technology | 2 | 27 | 0 | 29 |
+| Weird & Wonderful | 1 | 27 | 0 | 28 |
+| **Total** | **13** | **215** | **0** | **228** |
 
 ## Integrity Review
 
-- Repository Wonders represented: 218 of 218.
-- Scheduled titles represented: 205 of 205.
+- Repository Wonders represented: 228 of 228.
+- Scheduled titles represented: 215 of 215.
 - Approved candidate titles remaining: 0.
 - Exact or normalized duplicate titles: 0.
 - Duplicate publication dates: 0.
 - Every Scheduled Wonder has matching validated repository content and retains
   its permanent application category.
-- The newly Scheduled sequence has no consecutive category repeats, avoids
-  repeating a category within three publication slots, and never exceeds three
-  appearances of a category within a rolling 14-day window.
-- The controlled schedule spans May 28, 2026 through December 31, 2026 with no
+- The January 1 through January 10 sequence has no consecutive category
+  repeats.
+- The controlled schedule spans May 28, 2026 through January 10, 2027 with no
   unassigned dates.
-- Repository content now exists through the December 31, 2026 scheduled edition.
+- Repository content now exists through the January 10, 2027 scheduled edition.
 
 ## Current Editorial Concerns
 
 - No scheduled Wonder currently lacks validated repository content.
-- Food and History have the largest lifetime category totals at 28 each. Every
-  other permanent category has 27 Wonders.
+- Permanent category totals range from 28 to 29 Wonders.
