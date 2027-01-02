@@ -36,8 +36,19 @@ Only `Published`, `Scheduled`, and `Approved` are valid statuses.
 - A title must appear only once across all statuses.
 - Moving an Approved Wonder to Scheduled requires assigning an approved date.
 - A Scheduled Wonder requires validated repository content before publication.
+- Give every quiz three believable choices with one defensible answer. Use
+  a different mechanism or a familiar intuition for each wrong choice.
+  Keep the choices similar in length and specificity so the wording does
+  not give the answer away. When a wrong choice borrows from a real idea,
+  use the reveal to explain why it does not fit this Wonder.
 - Moving a Scheduled Wonder to Published happens when its publication date
   arrives and its repository content exists.
+- Look for familiar things that do something readers would swear they
+  cannot do. Reserve Reality-Bending for a standout premise or payoff.
+- Open explanations with something readers can picture. Follow the
+  surprise to its cause in plain language and end with something they can
+  remember and retell. Let humor come from the situation, and save the WOW
+  fact for a second discovery.
 
 ## Category Normalization
 
@@ -285,16 +296,16 @@ controlled Wonder.
 | 2026-12-29 | Why do oranges float before they are peeled? | Food | ⭐⭐ Curious Wonder | Scheduled |
 | 2026-12-30 | Why do stars have different colors? | Space | ⭐⭐ Curious Wonder | Scheduled |
 | 2026-12-31 | Why does the new year begin on January 1? | History | ⭐⭐⭐ Mind-Blowing Wonder | Scheduled |
-| 2027-01-01 | Why do cats' eyes shine in the dark? | Animals | ⭐⭐ Curious Wonder | Scheduled |
-| 2027-01-02 | Why do sundogs appear beside the Sun? | Earth | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-01 | Why do cats' eyes shine in the dark? | Animals | ⭐⭐⭐ Mind-Blowing Wonder | Scheduled |
+| 2027-01-02 | Why do sundogs appear beside the Sun? | Earth | ⭐⭐⭐⭐ Reality-Bending Wonder | Scheduled |
 | 2027-01-03 | How does a zipper lock its teeth together? | Technology | ⭐⭐ Curious Wonder | Scheduled |
 | 2027-01-04 | How can six dots make an alphabet? | History | ⭐⭐ Curious Wonder | Scheduled |
-| 2027-01-05 | Why does Saturn have a six-sided cloud pattern? | Space | ⭐⭐ Curious Wonder | Scheduled |
-| 2027-01-06 | Why does chocolate sometimes get a white coating? | Food | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-05 | Why does Saturn have a six-sided cloud pattern? | Space | ⭐⭐⭐⭐ Reality-Bending Wonder | Scheduled |
+| 2027-01-06 | Why does chocolate sometimes get a white coating? | Food | ⭐⭐⭐ Mind-Blowing Wonder | Scheduled |
 | 2027-01-07 | Why do we have fingernails? | Human Body | ⭐⭐ Curious Wonder | Scheduled |
-| 2027-01-08 | How can snow keep the ground warmer? | Earth | ⭐⭐ Curious Wonder | Scheduled |
-| 2027-01-09 | Why do some fridge magnets feel bumpy when they slide? | Technology | ⭐⭐ Curious Wonder | Scheduled |
-| 2027-01-10 | Why do wombats poop cubes? | Weird & Wonderful | ⭐⭐ Curious Wonder | Scheduled |
+| 2027-01-08 | How can snow keep the ground warmer? | Earth | ⭐⭐⭐⭐ Reality-Bending Wonder | Scheduled |
+| 2027-01-09 | Why do some fridge magnets feel bumpy when they slide? | Technology | ⭐⭐⭐ Mind-Blowing Wonder | Scheduled |
+| 2027-01-10 | Why do wombats poop cubes? | Weird & Wonderful | ⭐⭐⭐⭐ Reality-Bending Wonder | Scheduled |
 
 ## Schedule Gaps
 
